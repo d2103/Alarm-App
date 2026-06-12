@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Build outputs
+build/
+**/build/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated APK/AAB
+*.apk
+*.aab
+
+# Kotlin
+.kotlin/
